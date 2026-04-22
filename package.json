@@ -12,7 +12,7 @@
   "dependencies": {
     "@react-three/drei": "^9.88.16",
     "@react-three/fiber": "^8.15.11",
-    "@react-three/postprocessing": "^3.0.4",
+    "@react-three/postprocessing": "^2.16.2",
     "clsx": "^2.0.0",
     "framer-motion": "^10.16.4",
     "howler": "^2.2.4",
