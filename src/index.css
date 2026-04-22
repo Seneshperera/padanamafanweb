@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&family=Syne:wght@800&family=Inter:wght@400;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --primary: #ff2a00;
+  --primary-glow: rgba(255, 42, 0, 0.4);
+  --bg-deep: #050505;
+  --accent: #ff5533;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-deep);
+  color: #ffffff;
+  font-family: 'Space Grotesk', sans-serif;
+  overflow-x: hidden;
+  cursor: crosshair;
+}
+
+/* Aggressive Sri Lankan Rap Typography */
+h1, h2, h3, .heading-rap {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: -0.05em;
+}
+
+.text-mission {
+  font-family: 'Space Grotesk', sans-serif;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.5em;
+  font-size: 0.6rem;
+}
+
+/* Premium Visual Elements */
+.site-bg {
+  position: fixed;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 50% 50%, rgba(255, 42, 0, 0.05) 0%, rgba(0,0,0,1) 100%),
+    #000;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.crt-overlay {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.01), rgba(0, 255, 0, 0.005), rgba(0, 0, 255, 0.01));
+  background-size: 100% 4px, 3px 100%;
+  pointer-events: none;
+  z-index: 2000;
+  opacity: 0.2;
+}
+
+/* Custom Beveled Digital Button */
+.btn-system {
+  @apply relative px-12 py-4 bg-black/60 border-2 border-primary text-primary font-black uppercase italic tracking-widest transition-all duration-300;
+  clip-path: polygon(10% 0, 100% 0, 100% 70%, 90% 100%, 0 100%, 0 30%);
+  backdrop-filter: blur(10px);
+}
+
+.btn-system:hover {
+  @apply bg-primary text-black shadow-[0_0_50px_var(--primary-glow)];
+  transform: translateY(-2px);
+}
+
+.btn-system:active {
+  transform: translateY(1px);
+}
+
+/* Glitch Animation */
+@keyframes glitch-flicker {
+  0% { opacity: 0.8; transform: skew(0deg); }
+  5% { opacity: 0.2; transform: skew(2deg); }
+  10% { opacity: 0.8; transform: skew(0deg); }
+  15% { opacity: 0.5; transform: skew(-3deg); }
+  20% { opacity: 0.8; transform: skew(0deg); }
+  100% { opacity: 1; transform: skew(0deg); }
+}
+
+.animate-glitch {
+  animation: glitch-flicker 2s infinite linear;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #000;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 10px;
+}
+
+/* Neon Glow Utility */
+.glow-red {
+    text-shadow: 0 0 10px var(--primary-glow), 0 0 20px var(--primary-glow);
+}
+
+.border-bevel {
+    border-style: solid;
+    border-width: 1px;
+    border-image: linear-gradient(to bottom right, var(--primary), transparent 50%, var(--primary)) 1;
+}
